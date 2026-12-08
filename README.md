@@ -1,4 +1,4 @@
-<link>http://178.104.51.77:8501/</link>
+http://178.104.51.77:8501/- (Inactive)
 
 ### Zugló Weather Data Platform
 
@@ -50,6 +50,4 @@ The goal is to demonstrate how a real-world data pipeline can be designed end-to
 - Yearly comparison
 - Weather categorization
 
-### Try it
-<link>http://178.104.51.77:8501/</link>
 
